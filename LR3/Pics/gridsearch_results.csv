@@ -1,0 +1,4 @@
+﻿Классификатор,Лучшие параметры,Лучший F1-score CV
+Random Forest,"{'max_depth': None, 'min_samples_split': 4, 'n_estimators': 50}",0.9663367569249923
+Decision Tree,"{'criterion': 'gini', 'max_depth': None, 'min_samples_split': 4}",0.9579707438530969
+KNN,"{'knn__metric': 'euclidean', 'knn__n_neighbors': 3, 'knn__weights': 'uniform'}",0.9665359477124185
