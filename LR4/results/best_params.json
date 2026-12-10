@@ -13,5 +13,8 @@
     },
     "Gradient Boosting": {
         "classifier__n_estimators": 200
+    },
+    "XGBoost": {
+        "classifier__n_estimators": 100
     }
 }
