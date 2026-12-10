@@ -16,5 +16,8 @@
     },
     "XGBoost": {
         "classifier__n_estimators": 100
+    },
+    "SVM": {
+        "classifier__C": 1.0
     }
 }
