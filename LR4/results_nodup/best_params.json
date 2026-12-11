@@ -19,5 +19,11 @@
     },
     "SVM": {
         "classifier__C": 1.0
+    },
+    "Gaussian Naive Bayes": {
+        "classifier__var_smoothing": 1e-09
+    },
+    "LDA": {
+        "classifier__solver": "svd"
     }
 }

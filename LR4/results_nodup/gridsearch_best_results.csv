@@ -1,4 +1,5 @@
 ﻿Модель,F1-score,Лучшие параметры
+LDA,0.8102116499682422,{'classifier__solver': 'svd'}
 KNN,0.7865319865319865,{'classifier__n_neighbors': 5}
 XGBoost,0.775032175032175,{'classifier__n_estimators': 100}
 Random Forest,0.7597222222222223,{'classifier__n_estimators': 100}
@@ -6,3 +7,4 @@ Logistic Regression,0.7279057859703021,{'classifier__C': 0.1}
 Decision Tree,0.6813710261986125,{'classifier__max_depth': 5}
 Gradient Boosting,0.6725590066247212,{'classifier__n_estimators': 100}
 SVM,0.31341991341991343,{'classifier__C': 1.0}
+Gaussian Naive Bayes,0.1277737351401251,{'classifier__var_smoothing': 1e-09}

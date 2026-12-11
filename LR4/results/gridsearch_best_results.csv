@@ -2,7 +2,9 @@
 XGBoost,0.8262652947719689,{'classifier__n_estimators': 100}
 Random Forest,0.7673850574712645,{'classifier__n_estimators': 100}
 KNN,0.7611111111111111,{'classifier__n_neighbors': 7}
+LDA,0.7409961685823755,{'classifier__solver': 'svd'}
 Logistic Regression,0.6778682418050234,{'classifier__C': 0.1}
 Decision Tree,0.6627116549252255,{'classifier__max_depth': 5}
 Gradient Boosting,0.5158730158730159,{'classifier__n_estimators': 200}
 SVM,0.25872762714867975,{'classifier__C': 1.0}
+Gaussian Naive Bayes,0.11306500637317385,{'classifier__var_smoothing': 1e-09}
